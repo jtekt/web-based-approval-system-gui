@@ -37,7 +37,6 @@ const { session } = useAuth()
  * Current recipient (first pending)
  * ----------------------------- */
 const currentRecipient = computed(() => {
-  if (props.application.recipients.some((r) => r.refusal)) return null
   return (
     props.application.recipients.find((r) => !r.approval && !r.refusal) ?? null
   )
